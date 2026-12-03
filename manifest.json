@@ -1,0 +1,26 @@
+{
+  "short_name": "Covid19 Live Update Tracker",
+  "name": "https://covid19-live-update-tracker.blogspot.com",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpzG9OXpA3kbMDb1_sUpKSrgKCadujq4LiJekHNAf1UDRkMdssIwiv6RZFMbNrF9emGj_4frt969FyaahihoF9yLTbhuX8kTZf4YqFiwR2OGjYnimZTRKU11B-EKdxwDSmDTnAUO1vlJQ/s1600/IMG_20171012_184958+copy.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpzG9OXpA3kbMDb1_sUpKSrgKCadujq4LiJekHNAf1UDRkMdssIwiv6RZFMbNrF9emGj_4frt969FyaahihoF9yLTbhuX8kTZf4YqFiwR2OGjYnimZTRKU11B-EKdxwDSmDTnAUO1vlJQ/s1600/IMG_20171012_184958+copy.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
+  "orientation": "portrait"
+}
